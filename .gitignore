@@ -1,0 +1,5 @@
+*.part
+build.py
+src.html
+*.bak*
+_trasa_paths.txt
